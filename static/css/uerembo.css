@@ -1,0 +1,14 @@
+ol{ 
+    color: beige;
+    font-family: 'Courier New', Courier, 'Courier New', Courier, monospace
+    font-size: 30px;
+}
+table{
+    width: 75%;
+    border-collapse: collapse;
+    background-color: aqua;
+}
+th ,td{
+    border: 2px solid blue;
+    padding: 15px;
+}

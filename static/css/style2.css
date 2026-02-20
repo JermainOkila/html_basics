@@ -1,0 +1,28 @@
+.fruits{
+    color: green;
+    border: 2px solid black;
+    background-color: rgb(235, 74, 74);
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.football{
+    color: brown;
+    border: 2px;
+    background-color: aquamarine;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#computer{
+    color: darkblue;
+    border: 2px;
+    background-color: yellowgreen;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
